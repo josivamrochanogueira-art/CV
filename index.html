@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Josivam — Currículo Neon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("cv-theme");
+      var theme = saved || "dark";
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+</head>
+<body>
+  <canvas id="netCanvas" class="net-canvas" aria-hidden="true"></canvas>
+
+  <div class="scene" aria-hidden="true">
+    <div class="scene__glow scene__glow--cyan"></div>
+    <div class="scene__glow scene__glow--magenta"></div>
+    <div class="scene__glow scene__glow--orange"></div>
+    <div class="scene__tunnel"></div>
+    <div class="scene__circuit"></div>
+    <div class="scene__particles" id="sceneParticles"></div>
+  </div>
+
+  <header class="site-header" id="topo">
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__brand" href="#topo">
+        <span class="hex-icon hex-icon--sm"><i data-lucide="cpu"></i></span>
+        <span>JOSIVAM<span class="neon-magenta">.AI</span></span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#experiencia"><i data-lucide="briefcase"></i> EXP</a></li>
+        <li><a href="#formacao"><i data-lucide="graduation-cap"></i> EDU</a></li>
+        <li><a href="#idiomas"><i data-lucide="languages"></i> LANG</a></li>
+        <li><a href="#projetos"><i data-lucide="folder-kanban"></i> LAB</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+          <i data-lucide="sun" class="theme-toggle__icon theme-toggle__icon--sun"></i>
+          <i data-lucide="moon" class="theme-toggle__icon theme-toggle__icon--moon"></i>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero__copy reveal">
+        <p class="hero__eyebrow">
+          <span class="pulse-dot"></span>
+          ACESSO VITALÍCIO AO PERFIL DIGITAL
+        </p>
+        <h1 class="hero__title">
+          <span class="hero__title-main neon-text">JOSIVAM</span>
+          <span class="hero__title-sub">CURRÍCULO + PROJETOS + STACK</span>
+        </h1>
+        <p class="hero__tagline" id="tagline">
+          Transformo ideias em soluções digitais com código limpo e propósito.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--cyan" href="#experiencia"><i data-lucide="zap"></i> Iniciar sistema</a>
+          <a class="btn btn--magenta" href="#projetos"><i data-lucide="rocket"></i> Abrir lab</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat-pill">
+            <strong data-count="3">0</strong>
+            <span>anos código</span>
+          </div>
+          <div class="stat-pill">
+            <strong data-count="3">0</strong>
+            <span>labs ativos</span>
+          </div>
+          <div class="stat-pill">
+            <strong>FRONT</strong>
+            <span>core mode</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__stage reveal reveal--delay">
+        <aside class="float-icons float-icons--left">
+          <div class="hex-icon"><i data-lucide="brain"></i></div>
+          <div class="hex-icon hex-icon--magenta"><i data-lucide="bot"></i></div>
+          <div class="hex-icon hex-icon--orange"><i data-lucide="sparkles"></i></div>
+        </aside>
+
+        <div class="holo">
+          <div class="holo__rings" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="holo__core">
+            <img src="Josivam.jpeg" alt="Foto profissional de Josivam" width="480" height="480" />
+            <div class="holo__ai" aria-hidden="true">CV</div>
+          </div>
+          <div class="holo__base" aria-hidden="true"></div>
+        </div>
+
+        <aside class="float-icons float-icons--right">
+          <div class="hex-icon hex-icon--orange"><i data-lucide="settings-2"></i></div>
+          <div class="gold-badge">
+            <i data-lucide="award"></i>
+            <span>+ DE 3<br />MÓDULOS<br />ATIVOS</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experiência -->
+    <section class="section" id="experiencia">
+      <div class="section__head reveal">
+        <span class="section__chip"><i data-lucide="briefcase"></i> MÓDULO 01</span>
+        <h2>EXPERIÊNCIA <span class="neon-text">PROFISSIONAL</span></h2>
+        <p>Missões concluídas com entrega, colaboração e evolução contínua.</p>
+      </div>
+
+      <div class="mission-list">
+        <article class="neon-card reveal">
+          <div class="neon-card__edge" aria-hidden="true"></div>
+          <div class="neon-card__icon hex-icon"><i data-lucide="monitor-smartphone"></i></div>
+          <div class="neon-card__body">
+            <div class="neon-card__top">
+              <h3>Desenvolvedor Front-end</h3>
+              <span class="tag tag--cyan">2023 — ATUAL</span>
+            </div>
+            <p class="neon-card__place"><i data-lucide="building-2"></i> Tech Solutions</p>
+            <p>
+              Desenvolvimento de interfaces responsivas com HTML, CSS e JavaScript.
+              Colaboração em squads ágeis, otimização de performance e melhoria da
+              experiência do usuário em produtos web.
+            </p>
+            <ul class="chips">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="neon-card reveal">
+          <div class="neon-card__edge neon-card__edge--orange" aria-hidden="true"></div>
+          <div class="neon-card__icon hex-icon hex-icon--orange"><i data-lucide="clipboard-list"></i></div>
+          <div class="neon-card__body">
+            <div class="neon-card__top">
+              <h3>Assistente administrativo</h3>
+              <span class="tag tag--orange">2019 — 2021</span>
+            </div>
+            <p class="neon-card__place"><i data-lucide="building-2"></i> Serviços Gerais Ltda</p>
+            <p>
+              Organização de processos, atendimento e uso de planilhas e sistemas
+              de gestão. Base sólida em comunicação e resolução de problemas.
+            </p>
+            <ul class="chips">
+              <li>Excel</li><li>Comunicação</li><li>Organização</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Formação -->
+    <section class="section" id="formacao">
+      <div class="section__head reveal">
+        <span class="section__chip"><i data-lucide="graduation-cap"></i> MÓDULO 02</span>
+        <h2>FORMAÇÃO <span class="neon-text">ACADEMIC</span></h2>
+        <p>Protocolos de aprendizado que alimentam a prática diária.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="neon-panel reveal">
+          <div class="hex-icon"><i data-lucide="university"></i></div>
+          <h3>Análise e Desenvolvimento de Sistemas</h3>
+          <p class="meta">Faculdade Exemplo — Tecnólogo</p>
+          <p class="meta neon-cyan">2022 — 2025</p>
+          <p>Foco em programação web, banco de dados e engenharia de software.</p>
+        </article>
+        <article class="neon-panel reveal">
+          <div class="hex-icon hex-icon--magenta"><i data-lucide="book-open"></i></div>
+          <h3>Desenvolvimento Web Completo</h3>
+          <p class="meta">Curso Online — Certificação</p>
+          <p class="meta neon-magenta">2023</p>
+          <p>HTML, CSS, JavaScript, responsividade e boas práticas de UI.</p>
+        </article>
+        <article class="neon-panel reveal">
+          <div class="hex-icon hex-icon--orange"><i data-lucide="binary"></i></div>
+          <h3>Lógica de Programação</h3>
+          <p class="meta">Plataforma de Ensino — Certificação</p>
+          <p class="meta neon-orange">2021</p>
+          <p>Algoritmos, estruturas de controle e resolução de problemas.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Idiomas -->
+    <section class="section" id="idiomas">
+      <div class="section__head reveal">
+        <span class="section__chip"><i data-lucide="languages"></i> MÓDULO 03</span>
+        <h2>IDIOMAS <span class="neon-text">SIGNAL</span></h2>
+        <p>Canais de comunicação em diferentes frequências profissionais.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="lang-neon reveal" data-level="100">
+          <div class="ring" style="--level:100;--ring:var(--cyan)">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+              <circle class="ring__value" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <strong>100%</strong>
+          </div>
+          <h3>Português</h3>
+          <p>Nativo // canal principal</p>
+        </article>
+        <article class="lang-neon reveal" data-level="70">
+          <div class="ring" style="--level:70;--ring:var(--magenta)">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+              <circle class="ring__value" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <strong>70%</strong>
+          </div>
+          <h3>Inglês</h3>
+          <p>Intermediário — leitura técnica e conversação</p>
+        </article>
+        <article class="lang-neon reveal" data-level="40">
+          <div class="ring" style="--level:40;--ring:var(--orange)">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+              <circle class="ring__value" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <strong>40%</strong>
+          </div>
+          <h3>Espanhol</h3>
+          <p>Básico — compreensão e frases do dia a dia</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="section" id="projetos">
+      <div class="section__head reveal">
+        <span class="section__chip"><i data-lucide="folder-kanban"></i> MÓDULO 04</span>
+        <h2>PROJETOS <span class="neon-text">LAB</span></h2>
+        <p>Experimentos com prática, criatividade e resultado.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="project-neon reveal">
+          <div class="project-neon__visual">
+            <i data-lucide="layout-dashboard"></i>
+            <span class="project-neon__scan"></span>
+          </div>
+          <div class="project-neon__body">
+            <h3>Dashboard Financeiro</h3>
+            <p>Painel interativo para visualizar receitas, despesas e metas mensais.</p>
+            <ul class="chips"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+            <a href="#" class="link-neon">Deploy <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+        <article class="project-neon reveal">
+          <div class="project-neon__visual project-neon__visual--magenta">
+            <i data-lucide="shopping-bag"></i>
+            <span class="project-neon__scan"></span>
+          </div>
+          <div class="project-neon__body">
+            <h3>Loja Virtual Landing</h3>
+            <p>Página de produto com catálogo, animações e layout de conversão.</p>
+            <ul class="chips"><li>UI</li><li>Responsivo</li><li>A11y</li></ul>
+            <a href="#" class="link-neon link-neon--magenta">Deploy <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+        <article class="project-neon reveal">
+          <div class="project-neon__visual project-neon__visual--orange">
+            <i data-lucide="calendar-check"></i>
+            <span class="project-neon__scan"></span>
+          </div>
+          <div class="project-neon__body">
+            <h3>App de Tarefas</h3>
+            <p>Organizador com LocalStorage, filtros e tema claro/escuro.</p>
+            <ul class="chips"><li>JavaScript</li><li>Storage</li><li>UX</li></ul>
+            <a href="#" class="link-neon link-neon--orange">Deploy <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__bar">
+      <p>© <span id="year"></span> Josivam // HTML · CSS · JS · NEON SYSTEM</p>
+      <div class="footer__social">
+        <a href="#" class="hex-icon hex-icon--sm" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        <a href="#" class="hex-icon hex-icon--sm hex-icon--magenta" aria-label="GitHub"><i data-lucide="github"></i></a>
+        <a href="mailto:josivam@email.com" class="hex-icon hex-icon--sm hex-icon--orange" aria-label="E-mail"><i data-lucide="mail"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="back-top" href="#topo" id="backTop" aria-label="Voltar ao topo"><i data-lucide="chevron-up"></i></a>
+
+  <script src="https://unpkg.com/lucide@0.460.0"></script>
+  <script src="script.js"></script>
+</body>
+</html>
