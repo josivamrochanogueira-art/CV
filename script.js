@@ -181,7 +181,7 @@ function initSceneParticles() {
   if (!root) return;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-  const colors = ["#00e5ff", "#ff2bd6", "#ff9a1f", "#38b6ff"];
+  const colors = ["#00e5ff", "#7dff4a", "#ff9a1f", "#38b6ff"];
   const count = window.innerWidth < 720 ? 16 : 28;
   const frag = document.createDocumentFragment();
 
@@ -220,7 +220,7 @@ function initNetworkCanvas() {
     const styles = getComputedStyle(document.documentElement);
     return [
       styles.getPropertyValue("--cyan").trim() || "#00e5ff",
-      styles.getPropertyValue("--magenta").trim() || "#ff2bd6",
+      styles.getPropertyValue("--magenta").trim() || "#7dff4a",
       styles.getPropertyValue("--orange").trim() || "#ff9a1f",
     ];
   };
